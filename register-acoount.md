@@ -1,0 +1,28 @@
+# Register User
+
+## endpoint
+    /auth/register
+
+## method
+    POST
+
+## form data
+* email : email dari user
+* fullname : nama lengkap dari user
+* role : role user (default: user)
+* passsword : password user
+* confirm password : konfirmasi password user
+
+## success response
+```
+{
+    status: 200,
+    result: {
+        id: 1,
+        username: "isnanda.muhammad",
+        fullname: "Isnanda Muhammad Zain",
+        role: "user",
+        email: "isndmz@gmail.com",
+    }
+}
+```
