@@ -21,7 +21,7 @@
         id: 1,
         username: "isnanda.muhammad",
         fullname: "Isnanda Muhammad Zain",
-        role: "user",
+        roles: "user",
         email: "isndmz@gmail.com",
     }
 }
