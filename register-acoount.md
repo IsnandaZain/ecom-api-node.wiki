@@ -9,7 +9,7 @@
 ## form data
 * email : email dari user
 * fullname : nama lengkap dari user
-* role : role user (default: user)
+* roles : role user (default: user)
 * passsword : password user
 * confirm password : konfirmasi password user
 
