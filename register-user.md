@@ -26,3 +26,11 @@
     }
 }
 ```
+
+## error response
+```
+{
+    status: 400, etc
+    messages: "error message"
+}
+```
