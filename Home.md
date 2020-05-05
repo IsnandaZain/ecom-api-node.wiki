@@ -7,3 +7,4 @@
 * [logout](logout-user) *`post`*
 * [forgot-password](forgot-password) *`post`*
 * [change-password-forgot](change-password-forgot) *`post`*
+* [user-me](me-user) *`get`*
