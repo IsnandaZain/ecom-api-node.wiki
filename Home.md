@@ -1,6 +1,6 @@
 ## Ecom-API-Node Wiki
 
-## Admin Area
+### Admin Area
 untuk halaman admin bisa di akses [disini](admin-area)
 
 ### Auth
@@ -11,3 +11,6 @@ untuk halaman admin bisa di akses [disini](admin-area)
 * [forgot-password](forgot-password) *`post`*
 * [change-password-forgot](change-password-forgot) *`post`*
 * [user-me](me-user) *`get`*
+
+### Search
+* [search category](search-category) *`get`*
