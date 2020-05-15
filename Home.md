@@ -1,5 +1,8 @@
 ## Ecom-API-Node Wiki
 
+## Admin Area
+untuk halaman admin bisa di akses [disini](admin-area)
+
 ### Auth
 * [register](register-user) *`post`*
 * [login](login-user) *`post`*
