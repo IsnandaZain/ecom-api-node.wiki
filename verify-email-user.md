@@ -1,8 +1,8 @@
 # Verifikasi Email User
 
 ## endpoint
-    /verify-email/:verify_url
-    ex: /verify-email/893a217be5a1a821c927f6e43678e88b
+    auth/verify-email/:verify_url
+    ex: auth/verify-email/893a217be5a1a821c927f6e43678e88b
 
 ## method
     POST
